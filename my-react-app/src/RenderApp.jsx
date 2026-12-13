@@ -4,7 +4,7 @@ import rockImage from "./assets/rock-paper-scissors.png";
 import myLogo from "./assets/my-logo-7.png";
 import storeImage from "./assets/online-store.png";
 import myServices from "./assets/my-services-1.PNG";
-import profilePic from "./assets/profile-pic-smooth.png";
+import profilePic from "./assets/profile-pic-smooth2.png";
 import toDoListImage from "./assets/to-do-list-image.png";
 import restaurantImage from "./assets/restaurant-menu.png";
 import calculatorImage from "./assets/calculator.png";
