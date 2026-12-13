@@ -112,10 +112,10 @@ h2 {
 }
 
 .profile-pic {
-  max-width: 340px;
+  max-width: 325px;
   height: auto;
   object-fit: contain;
-  border-radius: 25px;
+  border-radius: 100px;
 }
 
 .color-name {
