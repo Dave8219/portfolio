@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import rockImage from "./assets/rock-paper-scissors.png";
-import myLogo from "./assets/my-logo-7.PNG";
+import myLogo from "./assets/my-logo-7.png";
 import storeImage from "./assets/online-store.png";
 import myServices from "./assets/my-services-1.PNG";
 import profilePic from "./assets/profile-picture.jpg";
