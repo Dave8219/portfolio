@@ -1,8 +1,7 @@
-import { useState } from "react";
 // import reactLogo from "./assets/react.svg";
 // import viteLogo from "./assets/vite.svg";
 // import heroImg from "./assets/hero.png";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Routes, Route } from "react-router-dom";
 import RenderApp from "./RenderApp.jsx";
 import Experience from "./Experience.jsx";
 import About from "./About.jsx";

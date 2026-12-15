@@ -1,7 +1,5 @@
-import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import rockImage from "./assets/rock-paper-scissors.png";
-import myLogo from "./assets/my-logo-7.png";
 import storeImage from "./assets/online-store.png";
 import myServices from "./assets/my-services-1.PNG";
 import profilePic from "./assets/profile-pic-smooth2.png";
@@ -13,6 +11,7 @@ import databaseImage from "./assets/database.png";
 import umbrellaImage from "./assets/umbrella-pic.png";
 import webImage from "./assets/web-image.jpeg";
 import "./renderApp.css";
+import { Footer, Header } from "./SiteLayout.jsx";
 
 const RenderApp = () => {
   return (
@@ -382,35 +381,7 @@ const RenderApp = () => {
           </div>
         </section>
       </main>
-    </>
-  );
-};
-
-const Header = () => {
-  return (
-    <>
-      <header className="header-container">
-        <div className="header-containers">
-          <img src={myLogo} alt="My Logo" className="my-logo" />
-        </div>
-        <div className="header-containers"></div>
-        <nav className="header-containers">
-          <ul className="nav-container">
-            <li>
-              <Link to="/">Home</Link>
-            </li>
-            <li>
-              <Link to="/experience">Experience</Link>
-            </li>
-            <li>
-              <Link to="/about">About Me</Link>
-            </li>
-            <li>
-              <Link to="/contact">Contact</Link>
-            </li>
-          </ul>
-        </nav>
-      </header>
+      <Footer />
     </>
   );
 };
@@ -434,7 +405,9 @@ const Section = () => {
 
           <br />
           <br />
-          <button className="learn-more-cta">Learn More</button>
+          <Link className="learn-more-cta" to="/experience">
+            Learn More
+          </Link>
           <div>
             <img
               src={myServices}

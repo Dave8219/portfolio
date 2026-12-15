@@ -121,6 +121,310 @@ h2 {
 .color-name {
   color: red;
 }
+
+.site-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.portfolio-page {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: 72px 56px 88px;
+  text-align: left;
+  flex: 1;
+}
+
+.page-intro {
+  max-width: 760px;
+  margin: 0 auto 64px;
+  text-align: center;
+}
+
+.about-intro {
+  max-width: 940px;
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  align-items: center;
+  gap: 48px;
+  text-align: left;
+}
+
+.about-intro-copy {
+  text-align: left;
+}
+
+.about-intro h1 {
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+}
+
+.about-intro-copy > p:last-child {
+  margin-left: 0;
+}
+
+.about-profile-image {
+  width: 220px;
+  height: 260px;
+  object-fit: cover;
+  object-position: center 32%;
+  border: 2px solid rgba(236, 161, 21, 0.65);
+  border-radius: 22px;
+  box-shadow: 16px 16px 0 rgba(236, 161, 21, 0.12);
+}
+
+.page-intro .eyebrow,
+.eyebrow {
+  color: rgb(236, 161, 21);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  margin-bottom: 14px;
+}
+
+.page-intro h1 {
+  color: white;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.12;
+  margin: 0 0 20px;
+  letter-spacing: -0.04em;
+}
+
+.page-intro > p:last-child,
+.about-intro-copy > p:last-child,
+.timeline-card p:not(.timeline-date):not(.timeline-company),
+.about-story > p:last-child,
+.skills-intro,
+.contact-card > p {
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.75;
+}
+
+.page-intro > p:last-child {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.experience-section h2,
+.client-section h2,
+.content-card h2,
+.skills-section h2 {
+  color: white;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  margin: 0 0 26px;
+}
+
+.timeline {
+  display: grid;
+  gap: 16px;
+}
+
+.timeline-card,
+.content-card,
+.client-card,
+.contact-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.025));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+}
+
+.timeline-card {
+  display: grid;
+  grid-template-columns: minmax(130px, 190px) 1fr;
+  gap: 24px;
+  padding: 26px 30px;
+}
+
+.timeline-date {
+  color: rgb(236, 161, 21);
+  font-weight: 700;
+}
+
+.timeline-card h3,
+.education-item h3 {
+  color: white;
+  font-size: 1.2rem;
+  margin: 0 0 6px;
+}
+
+.timeline-company {
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 12px;
+}
+
+.client-section {
+  margin-top: 76px;
+}
+
+.client-section .eyebrow {
+  margin-bottom: 10px;
+}
+
+.client-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.client-card {
+  padding: 22px 24px;
+  color: white;
+  font-size: 1.05rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 20px;
+}
+
+.content-card {
+  padding: 30px;
+}
+
+.content-card .eyebrow {
+  margin-bottom: 12px;
+}
+
+.content-card h2 {
+  margin-bottom: 16px;
+}
+
+.about-story > p:last-child {
+  margin-top: 12px;
+}
+
+.education-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+}
+
+.education-item {
+  display: flex;
+  gap: 18px;
+}
+
+.education-item > span {
+  min-width: 48px;
+  color: rgb(236, 161, 21);
+  font-weight: 700;
+}
+
+.education-item p {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.skills-section {
+  margin-top: 72px;
+}
+
+.skills-section h2 {
+  margin-bottom: 12px;
+}
+
+.skills-intro {
+  margin-bottom: 24px;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill-list li {
+  list-style: none;
+  padding: 10px 16px;
+  border: 1px solid rgba(236, 161, 21, 0.42);
+  border-radius: 999px;
+  color: white;
+  background: rgba(236, 161, 21, 0.08);
+}
+
+.tech-stack-image {
+  display: block;
+  width: min(100%, 680px);
+  height: auto;
+  margin: 32px auto 0;
+  border-radius: 10px;
+  background: #111;
+}
+
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-card {
+  width: min(620px, 100%);
+  margin: -20px auto 0;
+  padding: 42px 32px;
+  text-align: center;
+}
+
+.contact-label {
+  display: block;
+  color: rgb(236, 161, 21);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  margin-bottom: 16px;
+}
+
+.contact-card > a {
+  display: inline-block;
+  color: white;
+  font-size: clamp(1.35rem, 4vw, 2rem);
+  text-decoration-color: rgb(236, 161, 21);
+  text-underline-offset: 6px;
+  overflow-wrap: anywhere;
+}
+
+.contact-card > p {
+  margin-top: 18px;
+}
+
+.site-footer {
+  padding: 28px 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  color: rgba(255, 255, 255, 0.68);
+  text-align: center;
+}
+
+.site-footer nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 16px 0;
+}
+
+.site-footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.site-footer a:hover,
+.nav-container a:hover {
+  color: rgb(236, 161, 21);
+}
+
+.footer-copyright {
+  font-size: 0.85rem;
+}
+
+.learn-more-cta {
+  display: inline-block;
+  color: #171615;
+  text-decoration: none;
+}
+
+.learn-more-cta:hover {
+  background-color: rgb(255, 183, 49);
+}
 .hero-text {
   padding: 25px 35px;
   text-align: start;
@@ -374,6 +678,58 @@ h2 {
   .code-links h3,
   .code-links h3 a {
     font-size: 0.95rem;
+  }
+
+  .portfolio-page {
+    padding: 48px 20px 64px;
+  }
+
+  .page-intro {
+    margin-bottom: 42px;
+  }
+
+  .about-intro {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .about-intro-copy {
+    text-align: center;
+  }
+
+  .about-intro-copy > p:last-child {
+    margin-left: auto;
+  }
+
+  .about-profile-image {
+    width: 180px;
+    height: 210px;
+  }
+
+  .timeline-card {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 22px;
+  }
+
+  .client-section,
+  .skills-section {
+    margin-top: 52px;
+  }
+
+  .client-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content-card {
+    padding: 24px;
+  }
+
+  .contact-card {
+    padding: 34px 20px;
   }
 }
 
